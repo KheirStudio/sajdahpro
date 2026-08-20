@@ -183,3 +183,10 @@ footer a { color: var(--muted); }
   td { display: block; border: none; padding: 0; }
   td:first-child { color: var(--ink); font-weight: 600; margin-bottom: 0.3rem; }
 }
+
+/* Credits sit at the foot of the policy as fine print: smaller, quieter, and clearly
+   acknowledgements rather than terms the reader is agreeing to. */
+.fine { color: var(--muted); font-size: 0.85rem; }
+.credits { margin: 0 0 1rem; font-size: 0.85rem; }
+.credits dt { color: var(--ink); font-weight: 600; margin-top: 0.9rem; }
+.credits dd { margin: 0.2rem 0 0; color: var(--muted); line-height: 1.6; }
