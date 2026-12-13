@@ -17,7 +17,7 @@
 
 <p class="eyebrow">Sajdah Pro</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Version 3.3 · Effective 13 December 2026</p>
+<p class="meta">Version 3.6 · Effective 13 December 2026 · Adds Sajdah Pro for Android</p>
 
 <p class="lede">
   Sajdah Pro collects nothing about you. No accounts, no adverts, no analytics, no tracking,
@@ -41,6 +41,13 @@
 
 <p>We receive the first three not at all. We hold no database of users and there is nothing to sign in to.</p>
 
+<p>
+  On Android the same is true, but the services differ: city search and place names use
+  Open-Meteo and OpenStreetMap instead of Apple, and the mosque finder asks nothing at all,
+  because its list of mosques is built into the App. Section 4a sets out exactly what each
+  one receives.
+</p>
+
 <h2>1. Who we are</h2>
 <p>
   Sajdah Pro is published by <strong>Kheir Studio Limited</strong>, registered in England and
@@ -57,9 +64,9 @@
 
 <h2>2. Scope</h2>
 <p>
-  This policy covers the Sajdah Pro iOS app, its Apple Watch companion, and this page. It does
-  not cover Apple's own services, everyayah.com or Quran Foundation, which have their own
-  privacy practices.
+  This policy covers the Sajdah Pro iOS app, its Apple Watch companion, the Sajdah Pro Android
+  app, and this page. It does not cover Apple's or Google's own services, everyayah.com,
+  Quran Foundation, Open-Meteo or OpenStreetMap, which have their own privacy practices.
 </p>
 
 <h2>3. What stays on your device</h2>
@@ -67,8 +74,9 @@
   All of it. Your settings, your prayer and habit records, your counts, and everything you save or mark while reading.
 </p>
 <p>
-  This is written to your device's own storage. It is included in your iOS backups according
-  to your settings, and it is deleted when you delete the App. We never see it.
+  This is written to your device's own storage. It is included in your iOS backups, or in your
+  Android backup if you have one switched on, according to your settings, and it is deleted when
+  you delete the App. We never see it.
 </p>
 <p>
   The App's Home Screen, Lock Screen and Control Centre widgets, and its Apple Watch companion,
@@ -94,6 +102,48 @@
 <p>
   You can withdraw location permission at any time in iOS Settings. The App stays fully usable
   with a manually chosen city.
+</p>
+
+<h2>4a. Location on Android</h2>
+<p>
+  Prayer times and the Qibla are worked out on your phone, exactly as on iOS. Four things
+  differ, because Android phones do not all have the same map services:
+</p>
+<ul>
+  <li><strong>City search.</strong> If you type a city name, the query goes to
+      <a href="https://open-meteo.com/">Open-Meteo</a> (geocoding-api.open-meteo.com), which
+      returns matching places and each place's time zone. Only the text you typed is sent.</li>
+  <li><strong>The name of your town.</strong> When the App uses your current location, it shows
+      the name of the town. It asks your phone's own geocoder first, which on most phones is
+      provided by Google and handled under Google's privacy policy. If the phone has none, the
+      App asks <a href="https://www.openstreetmap.org/">OpenStreetMap</a>'s Nominatim service
+      instead, sending your position rounded to about a kilometre: enough to name the town, not
+      to find a street.</li>
+  <li><strong>Mosques.</strong> Nothing leaves your phone to find them. The list of mosques,
+      taken from OpenStreetMap and credited in Settings, is built into the App, so the search
+      runs on your phone and works with no signal at all. Earlier plans for this App described
+      a live query to a mapping service; there is none.</li>
+  <li><strong>The map on that screen.</strong> The map itself is drawn by Google Maps, which is
+      part of Google Play services on your phone. To draw it, Google receives the area being
+      shown, along with the ordinary technical data any Google Play services request carries,
+      and handles it under Google's own privacy policy. We do not ask Google which mosques are
+      nearby: that comes from the list inside the App, as above. On a phone without Google Play
+      services, and whenever the phone has no working connection, the App draws its own simple
+      map instead and nothing goes to Google at all.</li>
+</ul>
+<p>
+  These services see your IP address, as any web server does. We do not operate them, we
+  receive no copy of these requests, and we do not store your location.
+</p>
+<p>
+  On Android, feedback from Settings is written and sent inside the App, as it is on iOS, and
+  section 6a applies to it in exactly the same way. Nothing is sent unless you tap Send. If
+  sending fails, the App offers to hand the message to your own email app instead, and then
+  nothing reaches us unless you send that email yourself.
+</p>
+<p>
+  You can withdraw location permission at any time in Android Settings. The App stays fully
+  usable with a manually chosen city.
 </p>
 
 <h2>5. Quran recitation audio</h2>
@@ -123,8 +173,8 @@
   notification content leaves your phone.
 </p>
 <p>
-  If you switch on a prayer alarm in Settings, the App asks iOS to ring it at that prayer's
-  time. The alarm is kept and rung by your device. Nothing about it leaves your phone.
+  If you switch on a prayer alarm in Settings, the App asks your phone to ring it at that
+  prayer's time. The alarm is kept and rung by your device. Nothing about it leaves your phone.
 </p>
 <p>
   If you ask Siri a question about Sajdah Pro, such as when the next prayer is, Apple handles
@@ -189,13 +239,17 @@
 <h2>9. Sharing</h2>
 <p>Apart from feedback you choose to send us, we share personal data with nobody.</p>
 <p>
-  Data is handled by Apple (App Store, notifications and map searches), by everyayah.com and Quran Foundation (recitation audio), and, for feedback only, by a hosting provider and an email delivery provider acting as our processors on our instructions.
+  Data is handled by Apple (App Store, notifications and map searches on iOS), by Google
+  (Play, and the map and geocoder on Android), by Open-Meteo and OpenStreetMap (city search and
+  place names on Android), by everyayah.com and Quran Foundation (recitation audio), and, for
+  feedback only, by a hosting provider and an email delivery provider acting as our processors
+  on our instructions.
 </p>
 
 <h2>10. International transfers</h2>
 <p>
-  We are in the United Kingdom. Apple, everyayah.com and Quran Foundation may process requests
-  outside the UK.
+  We are in the United Kingdom. Apple, Google, Open-Meteo, OpenStreetMap, everyayah.com and
+  Quran Foundation may process requests outside the UK.
   Our feedback providers may process a message outside the UK. Where that happens we rely on the appropriate safeguards required by UK data protection law.
 </p>
 
@@ -249,15 +303,16 @@
   the App.
 </p>
 <p>
-  Network requests made by the App use HTTPS, enforced by Apple's App Transport Security.
+  Network requests made by the App use HTTPS, enforced by Apple's App Transport Security on
+  iOS and by the Android app's own network security settings, which switch cleartext off.
 </p>
 
 <h2>15. Changes</h2>
 <p>
   We will update this policy when the App changes, and before launching any feature that
   processes data differently. The current version and its effective date are always at the top
-  of this page, and the same text is readable offline in the App under Settings, About,
-  Privacy Policy.
+  of this page. A copy is readable offline in the App under Settings, About, Privacy Policy;
+  where an App's built-in copy is older than this page, this page is the current one.
 </p>
 
 <h2>16. Contact</h2>
@@ -304,8 +359,11 @@
       KFGQPC Uthmanic Script HAFS, by the King Fahd Glorious Qur'an Printing Complex.</dd>
   <dt>Prayer times</dt>
   <dd>Calculated on device with Adhan, by Batoul Apps, under the MIT licence.</dd>
-  <dt>Place search</dt>
-  <dd>Apple Maps geocoding, used only when you type a city name.</dd>
+  <dt>Place search and maps</dt>
+  <dd>Apple Maps geocoding on iOS, used only when you type a city name. On Android, Open-Meteo
+      geocoding for city search, and OpenStreetMap (Nominatim) for place names. Mosque data
+      © OpenStreetMap contributors, under the Open Database Licence. The map on the Android
+      mosque screen is drawn by Google Maps; the mosques on it are not Google's.</dd>
   <dt>Thanks</dt>
   <dd>To everyone who reported an error in the text. Corrections to the religious content are
       taken before features, and are welcome at
