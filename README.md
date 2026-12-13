@@ -10,6 +10,6 @@ Kheir Studio Limited.
 | Support | https://kheirstudio.github.io/sajdahpro/support.html |
 
 The privacy policy is also readable offline in the app under Settings, About, Privacy Policy.
-The canonical source is `PRIVACY_POLICY.md` in the app repository; keep the two in sync.
+The canonical source is `docs/PRIVACY_POLICY.md` in the app folder; keep the two in sync.
 
 Kheir Studio Limited, company number 17341526, United Kingdom.
